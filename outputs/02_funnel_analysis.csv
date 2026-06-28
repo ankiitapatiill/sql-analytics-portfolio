@@ -1,0 +1,6 @@
+stage_order,stage_name,users,top_of_funnel,prev_stage_users,pct_of_top,step_conversion_pct,users_dropped
+1,Page View,12146.0,12146.0,,100.0,,
+2,Product View,12146.0,12146.0,12146.0,100.0,100.0,0.0
+3,Add to Cart,7995.0,12146.0,12146.0,65.8,65.8,4151.0
+4,Checkout Started,4412.0,12146.0,7995.0,36.3,55.2,3583.0
+5,Purchase,3084.0,12146.0,4412.0,25.4,69.9,1328.0

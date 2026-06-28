@@ -1,0 +1,4 @@
+plan,customers,orders,total_revenue,avg_order_value,orders_per_customer,avg_lifetime_orders,retained_3plus,retention_rate_pct,avg_ltv
+premium,378,2842,2405968.0,847.0,7.52,8.6,359,95.0,6365.0
+pro,736,2879,2421766.0,841.0,3.91,5.0,536,72.8,3290.0
+basic,1386,3183,2718217.0,854.0,2.3,3.1,527,38.0,1961.0

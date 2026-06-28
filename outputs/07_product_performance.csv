@@ -1,0 +1,9 @@
+revenue_rank,product_name,category,list_price,total_orders,unique_customers,total_units_sold,total_revenue,revenue_share_pct,avg_selling_price,avg_discount_given,discount_depth_pct,return_rate_pct
+1,Hair Growth Kit,Hair Care,1799,1152,918,1338.0,2057348.0,25.9,1786.0,13.0,0.7,5.3
+2,Protein Powder,Nutrition,1299,1173,947,1336.0,1505077.0,19.0,1283.0,16.0,1.2,5.0
+3,Scalp Care Serum,Hair Care,899,1142,917,1314.0,1008708.0,12.7,883.0,16.0,1.7,4.3
+4,Sleep Support Capsules,Wellness,799,1145,910,1306.0,898705.0,11.3,785.0,14.0,1.8,5.0
+5,Biotin Supplements,Supplements,699,1160,919,1311.0,794440.0,10.0,685.0,14.0,2.0,4.4
+6,Multivitamin Pack,Supplements,599,1174,960,1340.0,686926.0,8.7,585.0,14.0,2.3,5.3
+7,Anti-Hairfall Shampoo,Hair Care,499,1201,938,1388.0,578949.0,7.3,482.0,17.0,3.4,4.7
+8,Detox Tea,Wellness,349,1207,953,1406.0,405638.0,5.1,336.0,16.0,4.5,4.6

@@ -1,0 +1,8 @@
+segment,customer_count,pct_of_total,avg_recency_days,avg_orders,avg_revenue,total_revenue,avg_rfm_score
+At Risk,621,25.1,74.0,5.4,4649.0,2887070.0,3.21
+Loyal Customers,590,23.9,303.0,4.2,3462.0,2042874.0,3.57
+Champions,271,11.0,365.0,5.8,5093.0,1380114.0,4.44
+New Customers,466,18.9,406.0,1.4,1226.0,571356.0,2.58
+Lost,367,14.8,93.0,1.5,1302.0,477807.0,1.63
+Needs Attention,139,5.6,224.0,1.3,1056.0,146766.0,1.92
+Potential Loyalists,18,0.7,209.0,2.0,2220.0,39964.0,2.69
